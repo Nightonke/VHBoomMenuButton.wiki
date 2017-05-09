@@ -1,6 +1,6 @@
 How to use BMB in just several lines of code?
 
-<p align="right">Swift | <a href="">Objective-C</a></p>
+<p align="right">Swift | <a href="https://github.com/Nightonke/VHBoomMenuButton/wiki/Basic-Usage-(Objective-C)">Objective-C</a></p>
 
 ### Create BMB
 
@@ -8,13 +8,16 @@ From version 2.0.0, BMB can be used directly in .storyboard or .xib. Add a view 
 ```
 var bmb = BoomMenuButton.init(frame: CGRect.init(x: 0, y: 0, width: 60, height: 60))
 ```
+And, don't forget to import BMB:
+```
+import VHBoomMenuButton
+```
 After adding a BMB in your view-controller, now you should tell BMB what kind of boom-buttons(the sub-buttons when booming) that you expect to boom by setting [ButtonEnum](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonSwift/BoomMenuButton/ButtonEnum.swift) property.
 
-1. 
-2. 
-3. 
-4.
-
+1. `ButtonEnum.simpleCircle` corresponding to [Simple Circle Button](https://github.com/Nightonke/VHBoomMenuButton/wiki/Simple-Circle-Button-(Swift))
+2. `ButtonEnum.textInsideCircle` corresponding to [Text Inside Circle Button](https://github.com/Nightonke/VHBoomMenuButton/wiki/Text-Inside-Circle-Button-(Swift))
+3. `ButtonEnum.textOutsideCircle` corresponding to [Text Outside Circle Button](https://github.com/Nightonke/VHBoomMenuButton/wiki/Text-Outside-Circle-Button-(Swift))
+4. `ButtonEnum.ham` corresponding to [Ham Button](https://github.com/Nightonke/VHBoomMenuButton/wiki/Text-Outside-Circle-Button-(Swift))
 ```
 bmb.buttonEnum = .simpleCircle
 ```
@@ -43,6 +46,6 @@ And now your BMB is ready for a boom.
 
 You must keep the number of piece-place-enum, number of button-place-enum and number of builders being the same.
 
-The name of piece-place-enum is `xxx_n_m`, where `xxx` is name(`dot` or `ham`), `n` is number and `m` represents different types. Similarly, the name of button-place-enum is `yyy_n_m`. You must keep the first `n` equals to the second one. But you needn't keep the two `m` same(The code above is an example: `dot_3_1` and `sc_3_3`). Unless the piece-place-enum is `share` or `custom`. Check 
+The name of piece-place-enum is `xxx_n_m`, where `xxx` is name(`dot` or `ham`), `n` is number and `m` represents different types. Similarly, the name of button-place-enum is `yyy_n_m`. You must keep the first `n` equals to the second one. But you needn't keep the two `m` same(The code above is an example: `dot_3_1` and `sc_3_3`). Unless the piece-place-enum is `share` or `custom`. Check [Share Style](https://github.com/Nightonke/VHBoomMenuButton/wiki/Share-Style-(Swift)) and [Custom Position](https://github.com/Nightonke/VHBoomMenuButton/wiki/Custom-Position-(Swift)) for more details.
 
 And the number of builders must be `n`. Any breaking-rules-code will get an assert.
