@@ -134,7 +134,7 @@ All piece-place-enum and button-place-enum can be found in [demo](https://github
 
 1. `PiecePlaceEnum.dot_1`  
     <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_1.png" width="91">
-1. `PiecePlaceEnum.dot_2_m`  
+1. `PiecePlaceEnum.dot_2_m`   
     <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_2_1.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_2_2.png" width="91">
 1. `PiecePlaceEnum.dot_3_m`  
     <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_3_1.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_3_2.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_3_3.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_3_4.png" width="91">
@@ -150,6 +150,10 @@ All piece-place-enum and button-place-enum can be found in [demo](https://github
     <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_8_1.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_8_2.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_8_3.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_8_4.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_8_5.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_8_6.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_8_7.png" width="91">
 1. `PiecePlaceEnum.dot_9_m`  
     <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_9_1.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_9_2.png" width="91"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/PiecePlaceEnum/dot_9_3.png" width="91">
+1. `PiecePlaceEnum.share`  
+    `PiecePlaceEnum.share` places the pieces as a share-style on BMB. Check the [demo](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonSwiftDemo/ShareVC.swift) and [wiki](https://github.com/Nightonke/VHBoomMenuButton/wiki/Share-Style-(Swift)) for more information.
+1. `PiecePlaceEnum.custom`  
+    `PiecePlaceEnum.custom` enables developers to customize the number and the positions of boom-buttons. Check the [demo](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonSwiftDemo/CustomPositionVC.swift) and [wiki](https://github.com/Nightonke/VHBoomMenuButton/wiki/Custom-Position-(Swift)) for more information.
 
 ### Button Place Enum for Simple Circle Button
 
@@ -157,5 +161,27 @@ All piece-place-enum and button-place-enum can be found in [demo](https://github
 
 1. `ButtonPlaceEnum.sc_1`  
     <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_1.png" width="100">
-1. 
-    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_1.png" width="100">
+1. `ButtonPlaceEnum.sc_2_m`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_2_1.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_2_2.png" width="100">
+1. `ButtonPlaceEnum.sc_3_m`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_3_1.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_3_2.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_3_3.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_3_4.png" width="100">
+1. `ButtonPlaceEnum.sc_4_m`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_4_1.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_4_2.png" width="100">
+1. `ButtonPlaceEnum.sc_5_m`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_5_1.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_5_2.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_5_3.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_5_4.png" width="100">
+1. `ButtonPlaceEnum.sc_6_m`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_6_1.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_6_2.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_6_3.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_6_4.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_6_5.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_6_6.png" width="100">
+1. `ButtonPlaceEnum.sc_7_m`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_7_1.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_7_2.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_7_3.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_7_4.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_7_5.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_7_6.png" width="100">
+1. `ButtonPlaceEnum.sc_8_m`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_8_1.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_8_2.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_8_3.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_8_4.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_8_5.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_8_6.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_8_7.png" width="100">
+1. `ButtonPlaceEnum.sc_9_m`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_9_1.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_9_2.png" width="100"><img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_9_3.png" width="100">
+1. `ButtonPlaceEnum.horizontal`  
+    `ButtonPlaceEnum.horizontal` place all the boom-buttons in a horizontal line.  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/horizontal.png">
+1. `ButtonPlaceEnum.vertical`  
+    `ButtonPlaceEnum.vertical` place all the boom-buttons in a vertical line.  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/vertical.png">
+1. `ButtonPlaceEnum.custom`  
+    `ButtonPlaceEnum.custom` enables developers to customize the number and the positions of boom-buttons. Check the [demo](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonSwiftDemo/CustomPositionVC.swift) and [wiki](https://github.com/Nightonke/VHBoomMenuButton/wiki/Custom-Position-(Swift)) for more information.
