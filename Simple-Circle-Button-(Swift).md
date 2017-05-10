@@ -2,7 +2,7 @@
 
 Add simple circle buttons with just an image for each to BMB.
 
-<p align="right">Swift | <a href="https://github.com/Nightonke/VHBoomMenuButton/wiki/Basic-Usage-(Objective-C)">Objective-C</a></p>
+<p align="right">Swift | <a href="https://github.com/Nightonke/VHBoomMenuButton/wiki/Simple-Circle-Button-(Objective-C)">Objective-C</a></p>
 
 ### Create BMB
 As mentioned in [Basic Usage](https://github.com/Nightonke/VHBoomMenuButton/wiki/Basic-Usage-(Swift)), BMB must know the kind of boom-buttons and how it should place the boom-buttons on itself and screen.
