@@ -11,7 +11,7 @@ bmb.buttonEnum = VHButtonSimpleCircle;
 bmb.piecePlaceEnum = VHPiecePlaceDOT_3_1;
 bmb.buttonPlaceEnum = VHButtonPlaceSC_3_1;
 ```
-For more information and pictures about [piece-place-enum]() and [button-place-enum](), check the lists below.
+For more information and pictures about [piece-place-enum](https://github.com/Nightonke/VHBoomMenuButton/wiki/Simple-Circle-Button-(Objective-C)#piece-place-enum-for-simple-circle-button) and [button-place-enum](https://github.com/Nightonke/VHBoomMenuButton/wiki/Simple-Circle-Button-(Objective-C)#button-place-enum-for-simple-circle-button), check the lists below.
 
 ### Add Builders
 The builder of simple circle button has lots of methods to customize the boom-buttons. **Needn't to set every attributes for boom-buttons, just customize what you want.** For example:
