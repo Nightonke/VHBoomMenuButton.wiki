@@ -157,3 +157,5 @@ All piece-place-enum and button-place-enum can be found in [demo](https://github
 
 1. `ButtonPlaceEnum.sc_1`  
     <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_1.png" width="100">
+1. 
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/SimpleCircleButton/sc_1.png" width="100">
