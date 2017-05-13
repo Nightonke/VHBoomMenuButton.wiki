@@ -24,7 +24,7 @@ for _ in 0..<bmb.piecePlaceEnum.pieceNumber() {
     bmb.addBuilder(builder)
 }
 ```
-In the above loop, the value of `bmb.piecePlaceEnum.pieceNumber()` is `3`, because the `piecePlaceEnum` is set to `.ham_3`. So we provide `3` builders for the `3` boom-buttons, with the same image `butterfly`, same text `Text` and same sub-text `Sub Text`
+In the above loop, the value of `bmb.piecePlaceEnum.pieceNumber()` is `3`, because the `piecePlaceEnum` is set to `.ham_3`. So we provide `3` builders for the `3` boom-buttons, with the same image `butterfly`, same text `Text` and same sub-text `Sub Text`.
 
 If you wanna customize more properties for boom-buttons:
 ```
