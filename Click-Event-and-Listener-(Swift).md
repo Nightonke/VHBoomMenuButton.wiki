@@ -33,6 +33,7 @@ index: Int) {
 func boomMenuButtonDidClickBackground(boomMenuButton bmb: BoomMenuButton) {
     animationLabel.text = "Click background!!!"
 }
+
 func boomMenuButtonWillReboom(boomMenuButton bmb: BoomMenuButton) {
     animationLabel.text = "Will RE-BOOM!!!";
 }
@@ -48,7 +49,6 @@ func boomMenuButtonWillBoom(boomMenuButton bmb: BoomMenuButton) {
 func boomMenuButtonDidBoom(boomMenuButton bmb: BoomMenuButton) {
     animationLabel.text = "Did BOOM!!!"
 }
-
 ```
 
 ### State of BMB
