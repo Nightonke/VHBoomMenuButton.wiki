@@ -10,23 +10,23 @@ The default value is `BoomEnum.horizontalThrow2`, check the effects and enums be
 1. `BoomEnum.straightLine`  
     <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/BoomStraightLine.gif" width="500">  
 
-2. `BoomEnum.BoomEnum.PARABOLA_1`(in .java) or `app:bmb_boomEnum="boomParabola_1"`(in .xml)  
-<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/boom-enum/boom-enum-parabola-1.png">  
+1. `BoomEnum.parabola1`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/BoomParabola1.gif" width="500">  
 
-3. `BoomEnum.BoomEnum.PARABOLA_2`(in .java) or `app:bmb_boomEnum="boomParabola_2"`(in .xml)  
-<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/boom-enum/boom-enum-parabola-2.png">  
+1. `BoomEnum.parabola2`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/BoomParabola2.gif" width="500">   
 
-4. `BoomEnum.BoomEnum.PARABOLA_3`(in .java) or `app:bmb_boomEnum="boomParabola_3"`(in .xml)  
-<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/boom-enum/boom-enum-parabola-3.png">  
+1. `BoomEnum.parabola3`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/BoomParabola3.gif" width="500">   
 
-5. `BoomEnum.BoomEnum.PARABOLA_4`(in .java) or `app:bmb_boomEnum="boomParabola_4"`(in .xml)  
-<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/boom-enum/boom-enum-parabola-4.png">  
+1. `BoomEnum.parabola4`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/BoomParabola4.gif" width="500">   
 
-6. `BoomEnum.BoomEnum.HORIZONTAL_THROW_1`(in .java) or `app:bmb_boomEnum="boomHorizontalThrow_1"`(in .xml)  
-<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/boom-enum/boom-enum-horizontal-throw-1.png">  
+1. `BoomEnum.horizontalThrow1`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/BoomHorizontalThrow1.gif" width="500">  
 
-7. `BoomEnum.BoomEnum.HORIZONTAL_THROW_2`(in .java) or `app:bmb_boomEnum="boomHorizontalThrow_2"`(in .xml)  
-<img src="https://github.com/Nightonke/BoomMenu/blob/master/Pictures/boom-enum/boom-enum-horizontal-throw-2.png">  
+1. `BoomEnum.horizontalThrow2`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/BoomHorizontalThrow2.gif" width="500">  
 
-8. `BoomEnum.BoomEnum.RANDOM`(in .java) or `app:bmb_boomEnum="boomRandom"`(in .xml)  
-This boom-enum will randomly pick up the other boom-enums to make animations.
+1. `BoomEnum.random`  
+    <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/BoomRandom.gif" width="500">  
