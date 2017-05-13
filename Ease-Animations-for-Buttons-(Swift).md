@@ -24,7 +24,7 @@ In BMB, for each boom-button, there are 6 kinds of animations when booming or re
 
 3. Scale animation when booming.
     ```
-    bmb8.boomScaleEaseName = Ease.linear
+    bmb.boomScaleEaseName = Ease.linear
     ```
     The default value is `Ease.outBack`
 
@@ -42,7 +42,7 @@ In BMB, for each boom-button, there are 6 kinds of animations when booming or re
 
 6. Scale animation when re-booming.
     ```
-    bmb8.reboomScaleEaseName = Ease.inBack
+    bmb.reboomScaleEaseName = Ease.inBack
     ```
     bmb.reboomRotateEaseName = Ease.inBack
 
