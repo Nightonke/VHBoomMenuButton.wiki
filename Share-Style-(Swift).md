@@ -24,8 +24,8 @@ BMB is able to act as a share-action-button. Check the [demo](https://github.com
 
     ```
     bmb.shareLineLength = 25
-    bmb2.shareLineWidth = 3
-    bmb2.dotRadius = 6
+    bmb.shareLineWidth = 3
+    bmb.dotRadius = 6
     bmb.shareLine1Color = UIColor.black
     bmb.shareLine2Color = UIColor.black
     ```
