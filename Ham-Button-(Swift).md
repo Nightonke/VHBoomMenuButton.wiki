@@ -280,3 +280,10 @@ All piece-place-enum and button-place-enum can be found in [demo](https://github
     <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/HamButton/vertical.png">
 1. `ButtonPlaceEnum.custom`  
     `ButtonPlaceEnum.custom` enables developers to customize the number and the positions of boom-buttons. Check the [demo](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonSwiftDemo/CustomPositionVC.swift) and [wiki](https://github.com/Nightonke/VHBoomMenuButton/wiki/Custom-Position-(Swift)) for more information.
+
+### The Special Boom-Button
+Sometimes we need to add a boom-button with "Cancel" on the last boom-button(the bottom one). And maybe the last one should have a larger top-margin with its above one. Then you can set this special attribute by:
+```
+bmb.buttonHamButtonTopMargin = 30
+```
+<img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/HamButton/ham_4_bottom_margin.png" width="300">
