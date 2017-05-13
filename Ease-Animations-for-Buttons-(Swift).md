@@ -44,7 +44,7 @@ In BMB, for each boom-button, there are 6 kinds of animations when booming or re
     ```
     bmb.reboomScaleEaseName = Ease.inBack
     ```
-    bmb.reboomRotateEaseName = Ease.inBack
+    The default value is `Ease.inBack`
 
 You can change movement, scale and rotation animations’ ease name with a line of code:
 ```
