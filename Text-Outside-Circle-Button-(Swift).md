@@ -1,6 +1,6 @@
 <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/TextOutsideCircleButton.gif">
 
-Add text inside circle buttons with a text and image outside for each to BMB.
+Add text outside circle buttons with a text outside and an image inside for each to BMB.
 
 <p align="right">Swift | <a href="https://github.com/Nightonke/VHBoomMenuButton/wiki/Text-Outside-Circle-Button-(Objective-C)">Objective-C</a></p>
 
