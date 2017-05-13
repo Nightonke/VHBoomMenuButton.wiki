@@ -1,5 +1,7 @@
 Different animations when the buttons boom or re-boom.
 
+<p align="right">Swift | <a href="https://github.com/Nightonke/VHBoomMenuButton/wiki/Different-Ways-to-Boom-(Objective-C)">Objective-C</a></p>
+
 ### Boom Enum
 To make BMB boom more vivider and more interesting, you can choose the following boom-enums by:
 ```
