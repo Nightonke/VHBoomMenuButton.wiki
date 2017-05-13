@@ -2,7 +2,7 @@
 
 Place all the buttons to anywhere on screen.
 
-<p align="right">Swift | <a href="https://github.com/Nightonke/VHBoomMenuButton/wiki/Custom-Position-(Objective-C)">Objective-C</a></p>
+<p align="right">Swift | <a href="https://github.com/Nightonke/VHBoomMenuButton/wiki/Button-Place-Alignments-(Objective-C)">Objective-C</a></p>
 
 ### Button Place Alignments
 
