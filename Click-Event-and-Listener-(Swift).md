@@ -21,8 +21,11 @@ for _ in 0..<bmb.piecePlaceEnum.pieceNumber() {
 If you want to manager all the click events in one method, you can use [BoomDelegate](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonSwift/BoomMenuButton/BoomDelegate.swift):
 ```
 ...
+
 bmb.boomDelegate = self
+
 ...
+
 func boomMenuButton(_ bmb: BoomMenuButton, didClickBoomButtonOfBuilder builder: BoomButtonBuilder, at
 index: Int) {
     // If you have implement clickedClosures for boom-buttons in builders,
