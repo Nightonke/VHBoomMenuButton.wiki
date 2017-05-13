@@ -2,7 +2,7 @@
 
 Use different and cute ease-animations for buttons.
 
-<p align="right"><a href="https://github.com/Nightonke/VHBoomMenuButton/wiki/Ease-(Swift)">Swift</a> | Objective-C</p>
+<p align="right"><a href="https://github.com/Nightonke/VHBoomMenuButton/wiki/Ease-Animations-for-Buttons-(Swift)">Swift</a> | Objective-C</p>
 
 ### Ease Animation
 Ease animation, in other words, time interpolator, defines the rate of change of an animation. This allows animations
