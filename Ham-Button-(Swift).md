@@ -1,6 +1,6 @@
 <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/HamButton.gif">
 
-Add ham buttons with with a title, subtitle and image inside for each to BMB.
+Add ham buttons with with a text, sub-text and image inside for each to BMB.
 
 <p align="right">Swift | <a href="https://github.com/Nightonke/VHBoomMenuButton/wiki/Ham-Button-(Objective-C)">Objective-C</a></p>
 
