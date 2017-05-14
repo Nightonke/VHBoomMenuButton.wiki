@@ -15,4 +15,10 @@ bmb.duration = 1;
 
 bmb.rotateDegree = M_PI * 8;
 bmb.frames = 80;  // The higher, the smoother animations the higher performances needed
+
+// Whether the BMB booms its boom-buttons in the whole screen. If NO, then BMB booms boom-buttons in its superview.
+bmb.isBoomInWholeScreen = YES;
+
+// Whether use a 3D transform animation when booming or rebooming.
+bmb. use3DTransformAnimation = NO;
 ```
