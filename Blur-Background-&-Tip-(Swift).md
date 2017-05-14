@@ -30,5 +30,5 @@ bmb.tipLabel().font = UIFont.systemFont(ofSize: 15)
 ### Fade Views in Background
 You can add views to perform fade-in and fade-out animations when booming and rebooming to background by:
 ```
-bmb1.addViewToBackground(view: addedView)
+bmb.addViewToBackground(view: addedView)
 ```
