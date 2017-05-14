@@ -10,6 +10,7 @@ The background when booming can have a blur effect by:
 bmb.backgroundBlurred = true
 bmb.blurEffect = UIBlurEffect.init(style: UIBlurEffectStyle.extraLight)
 ```
+Check [demo](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonSwiftDemo/BlurBackgroundAndTipVC.swift) for details.
 
 ### Tip
 You can add a text on background which is called `tip` in BMB:
