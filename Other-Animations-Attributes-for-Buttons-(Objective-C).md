@@ -22,3 +22,4 @@ bmb.isBoomInWholeScreen = YES;
 // Whether use a 3D transform animation when booming or rebooming.
 bmb. use3DTransformAnimation = NO;
 ```
+[3D Animation Demo](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonDemo/ThreeDAnimationVC.m) shows the difference of 3D animation.
