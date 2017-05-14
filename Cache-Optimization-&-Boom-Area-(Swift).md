@@ -7,12 +7,12 @@ In BMB, cache optimization is apply for avoiding re-create boom-buttons every ti
 ```
 bmb.cacheOptimized = false
 ```
-Notice that when bmb is used [in table-view](https://github.com/Nightonke/VHBoomMenuButton/wiki/Use-BMB-in-Table-View-(Swift)), cache optimization is turned off automatically.
+Notice that when BMB is used [in table-view](https://github.com/Nightonke/VHBoomMenuButton/wiki/Use-BMB-in-Table-View-(Swift)), cache optimization is turned off automatically.
 
 ### Boom Area
-Sometimes, maybe you want bmb to boom in its parent-view. Use the following code to do that:
+Sometimes, maybe you want BMB to boom in its parent-view. Use the following code to do that:
 ```
-bmb.isBoomInWholeScreen = true
+bmb.isBoomInWholeScreen = false
 ```
 
 <img src="https://github.com/Nightonke/BoomMenuButton-Images/blob/master/iOS/boomArea.png" width="500">
