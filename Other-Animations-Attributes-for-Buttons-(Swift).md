@@ -22,3 +22,4 @@ bmb.isBoomInWholeScreen = true
 // Whether use a 3D transform animation when booming or rebooming.
 bmb.use3DTransformAnimation = false
 ```
+[3D Animation Demo](https://github.com/Nightonke/VHBoomMenuButton/blob/master/VHBoomMenuButtonSwiftDemo/ThreeDAnimationVC.swift) shows the difference of 3D animation.
