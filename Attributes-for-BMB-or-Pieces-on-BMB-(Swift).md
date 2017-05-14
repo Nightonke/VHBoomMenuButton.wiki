@@ -6,7 +6,7 @@ How to change the size or margins of dots on BMB?
 We always talk about the attributes for boom-buttons of BMB, how about BMB itself?
 
 #### For BMB Itself
-For shadow:
+##### For shadow:
 ```
 bmb.hasShadow = true
 bmb.shadowColor = UIColor.darkGray
@@ -15,13 +15,14 @@ bmb.shadowOffsetX = 2
 bmb.shadowOffsetY = 2
 bmb.shadowRadius = 5;
 ```
-For button:
+##### For button:
 ```
 bmb.normalColor = UIColor.white
 bmb.highlightedColor = UIColor.lightGray
 bmb.unableColor = UIColor.black
 ```
-For draggable-BMB:
+BMB can be set to `unable` state by `bmb.isUserInteractionEnabled = false`
+##### For draggable-BMB:
 ```
 bmb.draggable = true
 bmb.edgeInsetsInSuperView = CGRect.init(x: 20, y: 20, width: 20, height: 20)
