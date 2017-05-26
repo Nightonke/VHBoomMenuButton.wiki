@@ -22,7 +22,7 @@ bmb.highlightedColor = UIColor.lightGray
 bmb.unableColor = UIColor.black
 ```
 BMB can be set to `unable` state by `bmb.isUserInteractionEnabled = false`
-##### For Draggable-BMB:
+##### For draggable-BMB:
 ```
 bmb.draggable = true
 bmb.edgeInsetsInSuperView = CGRect.init(x: 20, y: 20, width: 20, height: 20)
